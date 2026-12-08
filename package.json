@@ -1,0 +1,12 @@
+{
+  "name": "rowing-coffee",
+  "version": "1.0.0",
+  "description": "Proyecto académico: sitio de una cafetería ficticia con arquitectura SCSS.",
+  "scripts": {
+    "build:scss": "sass scss/main.scss:styles/styles.css --no-source-map",
+    "watch:scss": "sass --watch scss/main.scss:styles/styles.css --no-source-map"
+  },
+  "devDependencies": {
+    "sass": "^1.102.0"
+  }
+}
